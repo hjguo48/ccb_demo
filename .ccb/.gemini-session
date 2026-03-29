@@ -1,0 +1,18 @@
+{
+  "session_id": "ai-1774805095-19736",
+  "ccb_project_id": "63d6ccc15f786478b9de5e89a6f2b5e50625c4868eba7c1b8c63cafa9f38ad45",
+  "runtime_dir": "C:\\Users\\29019\\AppData\\Local\\Temp\\claude-ai-29019\\ai-1774805095-19736\\gemini",
+  "terminal": "wezterm",
+  "tmux_session": null,
+  "pane_id": "0",
+  "pane_title_marker": "CCB-Gemini",
+  "work_dir": "D:\\pycharm_project\\ccb_demo",
+  "work_dir_norm": "d:/pycharm_project/ccb_demo",
+  "start_dir": "D:\\pycharm_project\\ccb_demo",
+  "active": true,
+  "started_at": "2026-03-30 01:24:56",
+  "start_cmd": "$esc=[char]27; [Console]::Write(\"$esc]0;CCB-Gemini`a\"); $Host.UI.RawUI.WindowTitle = 'CCB-Gemini'; $env:CCB_MANAGED = '1'; $env:CCB_PARENT_PID = '19736'; $env:CCB_RUN_DIR = 'C:\\Users\\29019\\.cache\\ccb\\projects\\63d6ccc15f786478'; $env:CCB_CALLER = 'gemini'; $env:Path = 'C:\\Users\\29019\\AppData\\Local\\codex-dual\\bin;d:\\cursor\\resources\\app\\bin;C:\\Program Files\\Google\\Chrome\\Application;D:\\VMware\\bin\\;D:\\Java\\bin;E:\\Python\\Scripts\\;E:\\Python\\;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;D:\\MATLAB\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\PharosSystems\\Core;D:\\nodejs\\;C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js;D:\\Git\\Git\\cmd;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\Program Files\\Amazon\\AWSCLIV2\\;C:\\Program Files\\Git LFS;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\;C:\\Users\\29019\\AppData\\Local\\Microsoft\\WindowsApps;E:\\Fiddler;D:\\CLion\\CLion 2023.2.2\\bin;;C:\\Users\\29019\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\29019\\AppData\\Roaming\\npm;C:\\msys64\\ucrt64\\bin;c:\\mingw-w64\\x86_64-8.;D:\\WezTerm;;C:\\Users\\29019\\.local\\bin;C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\;C:\\Users\\29019\\AppData\\Local\\Microsoft\\WindowsApps;D:\\Visual Studio Code\\Microsoft VS Code\\bin;E:\\Fiddler;D:\\CLion\\CLion 2023.2.2\\bin;C:\\Users\\29019\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\29019\\AppData\\Roaming\\npm;C:\\msys64\\ucrt64\\bin;c:\\mingw-w64\\x86_64-8.1.0-win32-seh-rt_v6-rev0\\mingw64\\bin;C:\\mingw64\\bin;C:\\Users\\29019\\AppData\\Local\\Microsoft\\WinGet\\Links;D:\\MySQL\\mysql-8.0.39-winx64\\bin;D:\\cursor\\resources\\app\\bin;C:\\Users\\29019\\miniconda3;C:\\Users\\29019\\miniconda3\\condabin;C:\\Users\\29019\\miniconda3\\Scripts;D:\\obsidian;C:\\Users\\29019\\AppData\\Local\\codex-dual\\bin'; gemini --yolo",
+  "gemini_session_path": "C:\\Users\\29019\\.gemini\\tmp\\ccb-demo\\chats\\session-2026-03-29T16-11-f68ae65e.json",
+  "gemini_project_hash": "ccb-demo",
+  "gemini_session_id": "f68ae65e-ba01-4930-85e0-f7dd29789adf"
+}

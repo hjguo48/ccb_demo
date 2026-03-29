@@ -1,0 +1,20 @@
+{
+  "session_id": "ai-1774805095-19736",
+  "ccb_project_id": "63d6ccc15f786478b9de5e89a6f2b5e50625c4868eba7c1b8c63cafa9f38ad45",
+  "runtime_dir": "C:\\Users\\29019\\AppData\\Local\\Temp\\claude-ai-29019\\ai-1774805095-19736\\codex",
+  "input_fifo": "C:\\Users\\29019\\AppData\\Local\\Temp\\claude-ai-29019\\ai-1774805095-19736\\codex\\input.fifo",
+  "output_fifo": "C:\\Users\\29019\\AppData\\Local\\Temp\\claude-ai-29019\\ai-1774805095-19736\\codex\\output.fifo",
+  "terminal": "wezterm",
+  "tmux_session": null,
+  "pane_id": "1",
+  "pane_title_marker": "CCB-Codex",
+  "tmux_log": "C:\\Users\\29019\\AppData\\Local\\Temp\\claude-ai-29019\\ai-1774805095-19736\\codex\\bridge_output.log",
+  "work_dir": "D:\\pycharm_project\\ccb_demo",
+  "work_dir_norm": "d:/pycharm_project/ccb_demo",
+  "start_dir": "D:\\pycharm_project\\ccb_demo",
+  "active": true,
+  "started_at": "2026-03-30 01:24:55",
+  "start_cmd": "codex -c disable_paste_burst=true -c trust_level=\"trusted\" -c approval_policy=\"never\" -c sandbox_mode=\"danger-full-access\"; $code = $LASTEXITCODE; Write-Host \"`n[codex] exited with code $code. Press Enter to close...\"; Read-Host; exit $code",
+  "ended_at": "2026-03-30 00:15:19",
+  "codex_start_cmd": "codex -c disable_paste_burst=true -c trust_level=\"trusted\" -c approval_policy=\"never\" -c sandbox_mode=\"danger-full-access\"; $code = $LASTEXITCODE; Write-Host \"`n[codex] exited with code $code. Press Enter to close...\"; Read-Host; exit $code"
+}
